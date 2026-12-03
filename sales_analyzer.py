@@ -7,7 +7,7 @@ with open("sales_data.csv", "r") as file:
     data = csv.DictReader(file)
     for row in data:
         data_sales.append(row)
-print(f"{len(data_sales)} individual sales for January have been found.")
+print(f"{len(data_sales)} individual sales have been found.")
 
 print("\n--- Sales Data ---\n")
 # calculate revenue per product
@@ -79,7 +79,7 @@ with open("sales_report.txt", "w") as file:
 # summary csv: product_summary.csv
 with open("product_summary.csv", "w", newline="") as file:
     writer = csv.writer(file)
-    writer.writerow(["Product", "Total Revenue", "Total Quantity Sold"])
+    writer.writerow(["Product", "Total Quantity", "Total Revenue"])
     for product in prices:
-        writer.writerow([product, f"{prices[product]:.2f}", quantities[product]])
+        writer.writerow([product, quantities[product], f"{prices[product]:.2f}"])
         
