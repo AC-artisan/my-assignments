@@ -64,8 +64,8 @@ highest_day = max(daily_revenue, key=daily_revenue.get)
 print(f"\nDay with Highest Revenue: {highest_day} (${daily_revenue[highest_day]:.2f})")
 
 
-# formatted summary to sales.report.txt
-with open("sales.report.txt", "w") as file:
+# formatted summary to sales_report.txt
+with open("sales_report.txt", "w") as file:
     file.write(f"{len(data_sales)} individual sales for January have been found.\n\n")
     file.write("--- Sales Data ---\n\n")
     for product, revenue in prices.items():
